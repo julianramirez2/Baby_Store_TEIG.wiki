@@ -3,7 +3,7 @@
 
 ### **Logo del equipo**
 
-![](https://i.imgur.com/R10DnOG.png)
+![](https://i.imgur.com/vxvEZzE.png)
 
 ### **Modelo verbal**
 
