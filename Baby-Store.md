@@ -44,9 +44,13 @@ Para el código PHP y su documentación es necesario que se haga de la siguiente
 
 ### 3. Rutas
 
-Para las rutas se debe seguir la convención en una línea para las rutas de la siguiente forma:
+Para las rutas se debe seguir la convención de realizarlas en una línea para las rutas, además, para seguir el estilo de código se deben realizar las importaciones de los controladores al archivo "web.php" para realizar las rutas de la siguiente manera:
 
-`Route::get('/nombre', 'App\Http\Controllers\homeController@index')->name("home.index");`
+`Route::get('/', [HomeController::class,'main'])->name('mainPage');`
+
+
+
+
 
 ### 4. Métodos
 Para el contenido de los archivos de los controladores se debe seguir el siguiente estilo de programación:
