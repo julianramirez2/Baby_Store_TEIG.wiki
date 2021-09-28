@@ -28,7 +28,7 @@ En este punto se describirá el estilo de programación que debe tener para la p
 ### 1. Aspectos generales
 
 * Los archivos que contengan código PHP solo deben usar etiquetas como _<?php_ y _<?=_
-* Para nombrar las variables usaremos la convención snake_case. Ej: _variable_auxiliar_
+* Para nombrar las variables usaremos la convención camelCase. Ej: _variableAuxiliar_
 * Para nombrar los métodos usaremos la convención camelCase. Ej: _metodoPrueba_
 * Para otro tipo de nombres se seguirá la convención camelCase. Ej: _nombreDatos_
 * Los links, es decir, rutas de este tipo: `/nombre` debe seguir la convención camelCase
@@ -78,3 +78,4 @@ class Foo
     const CONSTANTE = '1.0';
 }
 ```
+
