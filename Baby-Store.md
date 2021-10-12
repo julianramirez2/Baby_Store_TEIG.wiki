@@ -15,7 +15,7 @@ La idea inicial del proyecto “Baby Store” parte de los ánimos de crear una 
 
 ### **Diagrama de arquitectura**
 
-![](https://i.imgur.com/2L2P6Bs.png)
+![](https://i.imgur.com/IfVyuaL.png)
 
 **Nota**: Los colores son solo para diferenciación de las líneas para evitar confusiones a la hora de analizarlo.
 
