@@ -55,34 +55,32 @@ Para las rutas se debe seguir la convención de realizarlas en una línea para l
 
 `Route::get('/', [HomeController::class,'main'])->name('mainPage');`
 
+Tener en cuenta la implementación de un campo `name` que sea claro para el uso durante toda el desarrollo, esto para mantener la consistencia y saber con claridad que estamos haciendo en el código.
 
 
 
+### 4. Modelos
+Para el contenido de los archivos de los modelos se debe seguir lo siguiente:
 
-### 4. Métodos
-Para el contenido de los archivos de los controladores se debe seguir el siguiente estilo de programación:
+> * Se deben declarar getters y setters para todas las variables de la clase
+> * Los atributos fillable deben abarcar todas las variables del modelo
+> * Se debe realizar los campos de relación con otros modelos solo al final de cada código de modelos.
+> * Heredar de Models.
+> * Nombre siempre en singular (ninguno debe ser plural).
 
-> * Se pueden incluir "_namespace xx\xx\xx_" dentro del código desde que sean necesarios
-> * Para nombrar la clase se sigue la convención mencionada en aspectos generales
-> * Los métodos de la clase deben seguir la convención mencionada en aspectos generales sumándole que los corchetes se deben colocar justo después de los `()` correspondientes dejando un espacio de una línea antes de iniciar el código y un espacio después de finalizar el código dentro de ellos de la siguiente manera:
+### 5. Migraciones
 
-```
-public function index(){
+Para las migraciones se debe hacer el correspondiente uso del comando `php artisan make:migration create_table_name` para generar automáticamente los archivos con sus respectivos nombres, no se tendrá que modificar el nombre a no ser de que la aplicación lo requiera.
 
-        return view('home.index');
-}
-```
+### 5. Controladores
 
-## Esta convención debe ser seguida para la escritura de cualquier método en cualquier lugar del código
+> * No realizar ningún llamado a `echo` desde el controlador
+> * Se importan solamente las librerías que sean necesarias.
+> * Validaciones en modelos
 
-### 5. Constantes
+### 5. Vistas
 
-Las contantes deben ser escritas en mayúsculas de la siguiente manera:
-
-```
-class Foo
-{
-    const CONSTANTE = '1.0';
-}
-```
-
+> * Para absolutamente todas las vistas debemos usar archivos blade.php
+> * Siempre heredar del layout correspondiente.
+> * Nunca usar PHP dentro de las vistas.
+> * Para obtención de datos usar siempre Getters de los modelos.
