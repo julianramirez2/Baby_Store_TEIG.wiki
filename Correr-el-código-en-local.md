@@ -8,4 +8,4 @@ A partir de este punto la aplicación estará corriendo perfectamente. Recordar 
 
 **A TENER EN CUENTA**
 
-Recordar modificar el archivo .env con las credenciales del acceso a la base de datos, de lo contrario no funcionará/
+Recordar modificar el archivo .env con las credenciales del acceso a la base de datos, de lo contrario no funcionará
