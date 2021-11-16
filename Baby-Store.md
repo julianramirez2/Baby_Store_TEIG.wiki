@@ -25,7 +25,10 @@ La idea inicial del proyecto “Baby Store” parte de los ánimos de crear una 
 Para este caso usamos la guia de estilo PSR-12 que ofrece PHP.
 [PSR-12 DOCUMENTATION](https://www.php-fig.org/psr/psr-12/)
 
-# Estándar para la codificación del proyecto
+Ejecutar el codigo:
+`composer global require friendsofphp/php-cs-fixer`
+
+# Reglas de programación
 
 En este punto se describirá el estilo de programación que debe tener para la programación de todos los elementos, métodos y demás código dentro del proyecto siguiendo una convención para que sea fácil y entendible el trabajo en el proyecto de todos los miembros.
 
