@@ -11,7 +11,7 @@ La idea inicial del proyecto “Baby Store” parte de los ánimos de crear una 
 
 ### **Diagrama de clases**
 
-![](https://i.imgur.com/nhdOUDq.png)
+![](https://i.imgur.com/gOYAMoW.png)
 
 ### **Diagrama de arquitectura**
 
