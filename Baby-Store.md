@@ -20,6 +20,10 @@ La idea inicial del proyecto “Baby Store” parte de los ánimos de crear una 
 **Nota**: Los colores son solo para diferenciación de las líneas para evitar confusiones a la hora de analizarlo.
 
 ***
+# Guia de estilo de programación
+
+Para este caso usamos la guia de estilo PSR-12 que ofrece PHP.
+[PSR-12 DOCUMENTATION](https://www.php-fig.org/psr/psr-12/)
 
 # Estándar para la codificación del proyecto
 
